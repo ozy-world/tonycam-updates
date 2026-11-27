@@ -8,5 +8,10 @@
                      "url":  "https://github.com/ozy-world/tonycam-updates/releases/download/whatsapp/WhatsAppBusiness.apkm",
                      "version":  "2.26.46.80",
                      "type":  "apkm"
-                 }
+                 },
+    "app":  {
+                "version":  "0.3.0",
+                "type":  "zip",
+                "url":  "https://github.com/ozy-world/tonycam-updates/releases/download/app/tonycam-app.zip"
+            }
 }

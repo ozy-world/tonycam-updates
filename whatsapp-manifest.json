@@ -10,7 +10,7 @@
                      "type":  "apkm"
                  },
     "app":  {
-                "version":  "0.3.0",
+                "version":  "0.3.1",
                 "type":  "zip",
                 "url":  "https://github.com/ozy-world/tonycam-updates/releases/download/app/tonycam-app.zip"
             }

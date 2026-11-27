@@ -1,0 +1,12 @@
+{
+    "whatsapp":  {
+                     "url":  "https://github.com/ozy-world/tonycam-updates/releases/download/whatsapp/WhatsApp.apk",
+                     "version":  "2.26.47.71",
+                     "type":  "apk"
+                 },
+    "business":  {
+                     "url":  "https://github.com/ozy-world/tonycam-updates/releases/download/whatsapp/WhatsAppBusiness.apkm",
+                     "version":  "2.26.46.80",
+                     "type":  "apkm"
+                 }
+}
